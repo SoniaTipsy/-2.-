@@ -1,0 +1,11 @@
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\bin\Debug\ShapesApp.exe.config
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\bin\Debug\ShapesApp.exe
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\bin\Debug\ShapesApp.pdb
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\obj\Debug\ShapesApp.csproj.AssemblyReference.cache
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\obj\Debug\ShapesApp.csproj.CoreCompileInputs.cache
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\obj\Debug\ShapesApp.exe
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\obj\Debug\ShapesApp.pdb
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\bin\Debug\ShapesLibrary.dll
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\bin\Debug\ShapesLibrary.pdb
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\obj\Debug\ShapesApp.exe.config
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesApp\obj\Debug\ShapesApp.csproj.Up2Date

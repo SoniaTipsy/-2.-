@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShapesLibrary", "ShapesLibrary\ShapesLibrary.csproj", "{ED2EC18E-3A15-462D-934A-2A1608A7960B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShapesApp", "ShapesApp\ShapesApp.csproj", "{0CF706A4-49FE-4B7B-A7E5-41611A068B07}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED2EC18E-3A15-462D-934A-2A1608A7960B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED2EC18E-3A15-462D-934A-2A1608A7960B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED2EC18E-3A15-462D-934A-2A1608A7960B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED2EC18E-3A15-462D-934A-2A1608A7960B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CF706A4-49FE-4B7B-A7E5-41611A068B07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CF706A4-49FE-4B7B-A7E5-41611A068B07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CF706A4-49FE-4B7B-A7E5-41611A068B07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CF706A4-49FE-4B7B-A7E5-41611A068B07}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F93EF116-B558-4B2D-99AB-1189361B0EB4}
+	EndGlobalSection
+EndGlobal

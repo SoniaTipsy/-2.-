@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CF706A4-49FE-4B7B-A7E5-41611A068B07}|ShapesApp\\ShapesApp.csproj|c:\\users\\thebe\\source\\repos\\factorymethodsolution\\shapesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CF706A4-49FE-4B7B-A7E5-41611A068B07}|ShapesApp\\ShapesApp.csproj|solutionrelative:shapesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\cylinderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\cylinderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\cubefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\cubefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\spherefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\spherefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\cylinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\cylinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\shape3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\shape3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesApp\\Program.cs",
+              "RelativeDocumentMoniker": "ShapesApp\\Program.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesApp\\Program.cs",
+              "RelativeToolTip": "ShapesApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:04:14.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CylinderFactory.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CylinderFactory.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\CylinderFactory.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CylinderFactory.cs",
+              "RelativeToolTip": "ShapesLibrary\\CylinderFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:01:30.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CubeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CubeFactory.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\CubeFactory.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CubeFactory.cs",
+              "RelativeToolTip": "ShapesLibrary\\CubeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:01:20.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SphereFactory.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\SphereFactory.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\SphereFactory.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\SphereFactory.cs",
+              "RelativeToolTip": "ShapesLibrary\\SphereFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:01:09.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShapeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\ShapeFactory.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\ShapeFactory.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\ShapeFactory.cs",
+              "RelativeToolTip": "ShapesLibrary\\ShapeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:00:56.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cylinder.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Cylinder.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\Cylinder.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Cylinder.cs",
+              "RelativeToolTip": "ShapesLibrary\\Cylinder.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:00:45.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Cube.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\Cube.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Cube.cs",
+              "RelativeToolTip": "ShapesLibrary\\Cube.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:00:34.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sphere.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Sphere.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\Sphere.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Sphere.cs",
+              "RelativeToolTip": "ShapesLibrary\\Sphere.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:00:21.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Shape3D.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Shape3D.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\Shape3D.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Shape3D.cs",
+              "RelativeToolTip": "ShapesLibrary\\Shape3D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:59:37.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Class1.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\Class1.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Class1.cs",
+              "RelativeToolTip": "ShapesLibrary\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:58:41.658Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

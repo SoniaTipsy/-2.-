@@ -1,0 +1,6 @@
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesLibrary\bin\Debug\ShapesLibrary.dll
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesLibrary\bin\Debug\ShapesLibrary.pdb
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesLibrary\obj\Debug\ShapesLibrary.csproj.AssemblyReference.cache
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesLibrary\obj\Debug\ShapesLibrary.csproj.CoreCompileInputs.cache
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesLibrary\obj\Debug\ShapesLibrary.dll
+C:\Users\thebe\source\repos\FactoryMethodSolution\ShapesLibrary\obj\Debug\ShapesLibrary.pdb
