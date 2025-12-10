@@ -37,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\shape3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\shape3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\shapeslibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED2EC18E-3A15-462D-934A-2A1608A7960B}|ShapesLibrary\\ShapesLibrary.csproj|solutionrelative:shapeslibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -80,18 +76,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-10T14:04:14.863Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CylinderFactory.cs",
-              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CylinderFactory.cs",
-              "RelativeDocumentMoniker": "ShapesLibrary\\CylinderFactory.cs",
-              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CylinderFactory.cs",
-              "RelativeToolTip": "ShapesLibrary\\CylinderFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T14:01:30.886Z"
             },
             {
               "$type": "Document",
@@ -179,15 +163,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Class1.cs",
-              "RelativeDocumentMoniker": "ShapesLibrary\\Class1.cs",
-              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\Class1.cs",
-              "RelativeToolTip": "ShapesLibrary\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "CylinderFactory.cs",
+              "DocumentMoniker": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CylinderFactory.cs",
+              "RelativeDocumentMoniker": "ShapesLibrary\\CylinderFactory.cs",
+              "ToolTip": "C:\\Users\\thebe\\source\\repos\\FactoryMethodSolution\\ShapesLibrary\\CylinderFactory.cs",
+              "RelativeToolTip": "ShapesLibrary\\CylinderFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T13:58:41.658Z"
+              "WhenOpened": "2025-12-10T14:01:30.886Z"
             }
           ]
         }
